@@ -1,3 +1,5 @@
+![logo](https://github.com/Veerbhadra2006/Veerbhadra2006/blob/main/Brown%20Wood%20Minimalist%20Profile%20LinkedIn%20Banner.png)
+
 <h1 align="left">
     <img
         src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=28&duration=2500&color=00F7FF&center=true&vCenter=true&width=520&lines=Rajesh+Pandey;Full+Stack+Developer;Building+cool+things+%F0%9F%9A%80"
